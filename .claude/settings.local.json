@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npx expo *)",
+      "Bash(npm run *)",
+      "Bash(set EXPO_NO_CORS=1)"
+    ]
+  }
+}
